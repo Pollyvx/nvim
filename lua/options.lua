@@ -2,4 +2,4 @@ require "nvchad.options"
 
 
 
-vim.opt.guifont = "SFMono Nerd Font:h12"
+vim.opt.guifont = "CommitMono Nerd Font:h12"
